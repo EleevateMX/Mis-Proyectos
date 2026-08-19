@@ -1,0 +1,29 @@
+{
+  "titulo": "Mis Proyectos",
+  "subtitulo": "Visor de programas y actividades de la carrera",
+  "autor": "Edy Airam Medina Cabrera",
+  "modulos": [
+    {
+      "id": "ansiedad-infantil",
+      "ruta": "modulos/ansiedad-infantil/",
+      "titulo": "Perfil de ansiedad en población infantil de 6 a 14 años",
+      "subtitulo": "La red de apoyo como factor asociado en un programa recreativo infantil",
+      "materia": "Bases Metodológicas de la Investigación",
+      "tipo": "Cartel de investigación",
+      "periodo": "julio–agosto 2026",
+      "institucion": "Universidad del Valle de México",
+      "etiquetas": ["cartel", "investigación", "psicología", "datos"],
+      "dato": { "valor": "r = −0.81", "leyenda": "red de apoyo ~ dependencia" },
+      "resumen": "Estudio descriptivo con 45 niñas y niños de un programa recreativo. Cinco índices de 0 a 100, dos muestras independientes y el cartel completo en versión digital.",
+      "publicado": true,
+      "destacado": true,
+      "accesos": [
+        { "etiqueta": "Cartel", "ancla": "#cartel" },
+        { "etiqueta": "Resultados", "ancla": "#resultados" },
+        { "etiqueta": "Método", "ancla": "#metodo" },
+        { "etiqueta": "Datos", "ancla": "#datos" },
+        { "etiqueta": "Referencias", "ancla": "#referencias" }
+      ]
+    }
+  ]
+}

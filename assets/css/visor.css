@@ -1,0 +1,227 @@
+/* visor.css — estilos propios del visor principal (catálogo de módulos). */
+
+.cabecera__interior { padding: 28px 0 54px; }
+
+.cabecera__fila {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-bottom: 40px;
+}
+
+.cabecera h1 {
+  font-size: clamp(30px, 5vw, 52px);
+  margin: 0 0 12px;
+  max-width: 18ch;
+}
+
+.cabecera__entrada {
+  font-size: clamp(15px, 2vw, 18px);
+  max-width: 56ch;
+  opacity: .93;
+  margin: 0;
+}
+
+.cuenta {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 26px;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: .05em;
+  text-transform: uppercase;
+  opacity: .9;
+}
+.cuenta__punto {
+  width: 7px; height: 7px;
+  border-radius: 50%;
+  background: #fff;
+}
+
+/* --- Secciones --- */
+.seccion { padding: 56px 0; }
+.seccion--alt { background: var(--fondo-alt); border-block: 1px solid var(--borde); }
+
+.seccion__titulo {
+  display: flex;
+  align-items: baseline;
+  gap: 14px;
+  margin-bottom: 8px;
+  flex-wrap: wrap;
+}
+.seccion__titulo h2 { font-size: clamp(21px, 3vw, 27px); margin: 0; }
+.seccion__nota { color: var(--texto-suave); max-width: 62ch; margin: 0 0 28px; }
+
+/* --- Rejilla de módulos --- */
+.rejilla {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 22px;
+}
+
+.modulo {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  transition: transform .15s ease, box-shadow .15s ease;
+}
+.modulo:hover { transform: translateY(-3px); box-shadow: var(--sombra-alta); }
+
+.modulo__cinta {
+  background: linear-gradient(120deg, var(--vino), var(--rojo));
+  color: #fff;
+  padding: 18px 22px;
+}
+.modulo__tipo {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  opacity: .85;
+}
+.modulo__dato {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  margin-top: 6px;
+  flex-wrap: wrap;
+}
+.modulo__dato b { font-size: 30px; letter-spacing: -.02em; font-weight: 800; }
+.modulo__dato span { font-size: 12px; opacity: .88; }
+
+.modulo__cuerpo { padding: 20px 22px; flex: 1; display: flex; flex-direction: column; }
+.modulo__cuerpo h3 { font-size: 19px; margin-bottom: 6px; }
+.modulo__sub { color: var(--texto-suave); font-size: 14px; margin-bottom: 14px; }
+.modulo__resumen { font-size: 14px; color: var(--texto-suave); margin-bottom: 16px; }
+
+.modulo__meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 18px;
+}
+
+.modulo__accesos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  padding-top: 16px;
+  margin-top: auto;
+  border-top: 1px solid var(--borde);
+}
+.modulo__accesos a {
+  font-size: 12.5px;
+  color: var(--texto-suave);
+  text-decoration: none;
+  padding: 4px 9px;
+  border-radius: 999px;
+  background: var(--fondo-alt);
+}
+.modulo__accesos a:hover { color: var(--rojo); }
+
+.modulo__pie {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  padding: 0 22px 20px;
+}
+
+.vacio {
+  padding: 44px;
+  text-align: center;
+  color: var(--texto-suave);
+}
+
+/* --- Bloque del generador de QR --- */
+.qr-bloque { padding: 26px; }
+
+.qr-selector {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+.qr-selector button {
+  border: 1px solid var(--borde-fuerte);
+  background: var(--superficie);
+  color: var(--texto-suave);
+  border-radius: 999px;
+  padding: 7px 14px;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.qr-selector button[aria-pressed="true"] {
+  background: var(--rojo);
+  border-color: transparent;
+  color: #fff;
+}
+
+.qr-etiqueta {
+  display: block;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  color: var(--texto-tenue);
+  margin: 14px 0 6px;
+}
+.qr-controles > .qr-etiqueta:first-child { margin-top: 0; }
+
+.pasos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 18px;
+  margin-top: 30px;
+  padding: 0;
+  list-style: none;
+  counter-reset: paso;
+}
+.pasos li {
+  counter-increment: paso;
+  padding: 18px 20px;
+  background: var(--superficie);
+  border: 1px solid var(--borde);
+  border-radius: var(--radio-chico);
+  font-size: 14px;
+  color: var(--texto-suave);
+}
+.pasos li::before {
+  content: counter(paso);
+  display: grid;
+  place-items: center;
+  width: 26px; height: 26px;
+  border-radius: 8px;
+  background: var(--rojo);
+  color: #fff;
+  font-weight: 700;
+  font-size: 13px;
+  margin-bottom: 10px;
+}
+.pasos b { color: var(--texto); display: block; margin-bottom: 3px; }
+
+/* --- Pie --- */
+.pie {
+  background: var(--vino-hondo);
+  color: rgba(255, 255, 255, .82);
+  padding: 30px 0;
+  font-size: 13px;
+}
+.pie__interior {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+.pie a { color: #fff; }
+.pie em { opacity: .8; }
+
+@media (max-width: 640px) {
+  .seccion { padding: 40px 0; }
+  .rejilla { grid-template-columns: 1fr; }
+}

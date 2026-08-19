@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Perfil de ansiedad en población infantil de 6 a 14 años · UVM</title>
+<meta name="description" content="Cartel y trabajo completo de Bases Metodológicas de la Investigación: perfil de ansiedad de 45 niñas y niños de 6 a 14 años en un programa recreativo y su relación con la red de apoyo.">
+<meta name="color-scheme" content="light dark">
+<link rel="stylesheet" href="../../assets/css/base.css">
+<link rel="stylesheet" href="modulo.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23c8102e'/%3E%3Ctext x='16' y='23' font-family='sans-serif' font-size='18' font-weight='bold' fill='%23fff' text-anchor='middle'%3Er%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+
+<div class="barra">
+  <div class="barra__interior">
+    <a class="barra__volver" href="../../">
+      <span aria-hidden="true">←</span><span class="texto">Mis Proyectos</span>
+    </a>
+    <span class="barra__titulo" id="barra-titulo">Perfil de ansiedad en población infantil</span>
+    <div class="barra__acciones">
+      <button class="boton boton--chico" type="button" id="abrir-qr">Código QR</button>
+      <button class="boton boton--chico" type="button" id="cambiar-tema" aria-pressed="false">Tema</button>
+    </div>
+  </div>
+</div>
+
+<header class="portada">
+  <div class="contenedor portada__marco">
+    <p class="portada__cinta" id="portada-cinta"></p>
+    <h1 id="portada-titulo"></h1>
+    <p class="portada__sub" id="portada-sub"></p>
+    <p class="portada__autores" id="portada-autores"></p>
+    <p class="portada__docente" id="portada-docente"></p>
+    <div class="portada__acciones">
+      <a class="boton boton--claro" href="cartel.html" target="_blank" rel="noopener">Ver el cartel completo</a>
+      <a class="boton boton--claro" href="#resultados">Ir a los resultados</a>
+      <a class="boton boton--claro" href="#datos">Explorar los datos</a>
+    </div>
+  </div>
+</header>
+
+<div class="disposicion">
+  <nav class="menu" aria-label="Secciones del trabajo">
+    <p class="menu__titulo">Contenido</p>
+    <ol id="menu-lista"></ol>
+  </nav>
+
+  <main class="contenido" id="contenido">
+    <div id="secciones" aria-busy="true">
+      <p class="panel">Cargando el trabajo…</p>
+    </div>
+  </main>
+</div>
+
+<footer class="pie-modulo">
+  <div class="pie-modulo__interior">
+    <span id="pie-texto">Universidad del Valle de México</span>
+    <em id="pie-lema"></em>
+  </div>
+</footer>
+
+<dialog class="ventana" id="ventana-qr" aria-labelledby="ventana-qr-titulo">
+  <div class="ventana__cabeza">
+    <h2 id="ventana-qr-titulo">Código QR de este módulo</h2>
+    <button class="boton boton--chico" type="button" id="cerrar-qr">Cerrar</button>
+  </div>
+  <div class="ventana__cuerpo">
+    <div id="qr-modulo"></div>
+  </div>
+</dialog>
+
+<script src="../../assets/js/qr.js"></script>
+<script src="../../assets/js/qr-panel.js"></script>
+<script src="contenido.js"></script>
+<script src="graficas.js"></script>
+<script src="modulo.js"></script>
+</body>
+</html>

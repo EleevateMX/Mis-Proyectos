@@ -1,0 +1,1417 @@
+{
+ "meta": {
+  "n": 45,
+  "nM1": 25,
+  "nM2": 20,
+  "fechaM1": "30 de julio de 2026",
+  "fechaM2": "4 al 13 de agosto de 2026",
+  "edadMedia": 10.11,
+  "edadDE": 2.76,
+  "nInatencion": 34,
+  "aplicadores": [
+   "Aplicador A",
+   "Aplicador B",
+   "Aplicador C",
+   "Aplicador D",
+   "Aplicador E"
+  ],
+  "cortes": [
+   {
+    "nivel": "mínimo",
+    "rango": "menos de 25"
+   },
+   {
+    "nivel": "leve",
+    "rango": "25 a 44"
+   },
+   {
+    "nivel": "moderado",
+    "rango": "45 a 64"
+   },
+   {
+    "nivel": "marcado",
+    "rango": "65 o más"
+   }
+  ],
+  "indices": [
+   {
+    "clave": "social",
+    "etiqueta": "Ansiedad social"
+   },
+   {
+    "clave": "general",
+    "etiqueta": "Ansiedad general"
+   },
+   {
+    "clave": "inatencion",
+    "etiqueta": "Inatención"
+   },
+   {
+    "clave": "dependencia",
+    "etiqueta": "Dependencia / separación"
+   },
+   {
+    "clave": "apoyo",
+    "etiqueta": "Red de apoyo"
+   }
+  ]
+ },
+ "casos": [
+  {
+   "nombre": "Aitana Ávila",
+   "muestra": 1,
+   "edad": 11,
+   "banda": "10-11",
+   "social": 25.0,
+   "general": 18.0,
+   "inatencion": 3.0,
+   "dependencia": 3.0,
+   "apoyo": 100.0,
+   "moduloAtencion": true,
+   "modulos": [
+    "checkin",
+    "cuentos",
+    "escala",
+    "sociograma",
+    "atencion"
+   ],
+   "aplicador": "Aplicador A",
+   "fecha": "2026-07-30",
+   "observaciones": "Ansiedad social leve (25); ansiedad general baja (18); inatención baja (3); dependencia baja (3); red de apoyo alta (100).",
+   "nivel": "leve"
+  },
+  {
+   "nombre": "Alejandro Vargas",
+   "muestra": 1,
+   "edad": 6,
+   "banda": "6-7",
+   "social": 36.0,
+   "general": 32.0,
+   "inatencion": 28.0,
+   "dependencia": 35.0,
+   "apoyo": 57.0,
+   "moduloAtencion": true,
+   "modulos": [
+    "checkin",
+    "cuentos",
+    "atencion",
+    "globos",
+    "memorama"
+   ],
+   "aplicador": "Aplicador C",
+   "fecha": "2026-07-30",
+   "observaciones": "Ansiedad social leve (36); ansiedad general media (32); inatención media (28); dependencia alta (35); red de apoyo baja (57).",
+   "nivel": "leve"
+  },
+  {
+   "nombre": "Andrés Ríos",
+   "muestra": 1,
+   "edad": 8,
+   "banda": "8-9",
+   "social": 47.0,
+   "general": 39.0,
+   "inatencion": 41.0,
+   "dependencia": 19.0,
+   "apoyo": 67.0,
+   "moduloAtencion": true,
+   "modulos": [
+    "checkin",
+    "escala",
+    "cuentos",
+    "atencion",
+    "memorama"
+   ],
+   "aplicador": "Aplicador B",
+   "fecha": "2026-07-30",
+   "observaciones": "Ansiedad social moderada (47); ansiedad general media (39); inatención alta (41); dependencia media (19); red de apoyo media (67).",
+   "nivel": "moderado"
+  },
+  {
+   "nombre": "Camila Sánchez",
+   "muestra": 1,
+   "edad": 14,
+   "banda": "14",
+   "social": 44.0,
+   "general": 29.0,
+   "inatencion": null,
+   "dependencia": 21.0,
+   "apoyo": 73.0,
+   "moduloAtencion": false,
+   "modulos": [
+    "checkin",
+    "cuentos",
+    "sociograma",
+    "escala",
+    "apoyo"
+   ],
+   "aplicador": "Aplicador B",
+   "fecha": "2026-07-30",
+   "observaciones": "Ansiedad social leve (44); ansiedad general media (29); inatención no evaluada; dependencia media (21); red de apoyo media (73).",
+   "nivel": "leve"
+  },
+  {
+   "nombre": "Carolina Escalante",
+   "muestra": 1,
+   "edad": 11,
+   "banda": "10-11",
+   "social": 19.0,
+   "general": 18.0,
+   "inatencion": 1.0,
+   "dependencia": 10.0,
+   "apoyo": 65.0,
+   "moduloAtencion": true,
+   "modulos": [
+    "checkin",
+    "cuentos",
+    "escala",
+    "sociograma",
+    "atencion"
+   ],
+   "aplicador": "Aplicador A",
+   "fecha": "2026-07-30",
+   "observaciones": "Ansiedad social mínima (19); ansiedad general baja (18); inatención baja (1); dependencia baja (10); red de apoyo media (65).",
+   "nivel": "mínimo"
+  },
+  {
+   "nombre": "Daniel Herrera",
+   "muestra": 1,
+   "edad": 14,
+   "banda": "14",
+   "social": 56.0,
+   "general": 50.0,
+   "inatencion": null,
+   "dependencia": 35.0,
+   "apoyo": 54.0,
+   "moduloAtencion": false,
+   "modulos": [
+    "checkin",
+    "cuentos",
+    "escala",
+    "sociograma",
+    "apoyo"
+   ],
+   "aplicador": "Aplicador A",
+   "fecha": "2026-07-30",
+   "observaciones": "Ansiedad social moderada (56); ansiedad general alta (50); inatención no evaluada; dependencia alta (35); red de apoyo baja (54).",
+   "nivel": "moderado"
+  },
+  {
+   "nombre": "Diego Morales",
+   "muestra": 1,
+   "edad": 13,
+   "banda": "12-13",
+   "social": 64.0,
+   "general": 15.0,
+   "inatencion": null,
+   "dependencia": 74.0,
+   "apoyo": 20.0,
+   "moduloAtencion": false,
+   "modulos": [
+    "checkin",
+    "cuentos",
+    "escala",
+    "sociograma",
+    "apoyo"
+   ],
+   "aplicador": "Aplicador A",
+   "fecha": "2026-07-30",
+   "observaciones": "Ansiedad social moderada (64); ansiedad general baja (15); inatención no evaluada; dependencia alta (74); red de apoyo baja (20).",
+   "nivel": "moderado"
+  },
+  {
+   "nombre": "Gael Mendoza",
+   "muestra": 1,
+   "edad": 6,
+   "banda": "6-7",
+   "social": 3.0,
+   "general": 14.0,
+   "inatencion": 38.0,
+   "dependencia": 3.0,
+   "apoyo": 100.0,
+   "moduloAtencion": true,
+   "modulos": [
+    "checkin",
+    "memorama",
+    "atencion",
+    "cuentos"
+   ],
+   "aplicador": "Aplicador A",
+   "fecha": "2026-07-30",
+   "observaciones": "Ansiedad social mínima (3); ansiedad general baja (14); inatención alta (38); dependencia baja (3); red de apoyo alta (100).",
+   "nivel": "mínimo"
+  },
+  {
+   "nombre": "Ian Acosta",
+   "muestra": 1,
+   "edad": 8,
+   "banda": "8-9",
+   "social": 56.0,
+   "general": 26.0,
+   "inatencion": 20.0,
+   "dependencia": 16.0,
+   "apoyo": 100.0,
+   "moduloAtencion": true,
+   "modulos": [
+    "checkin",
+    "cuentos",
+    "atencion",
+    "memorama",
+    "escala"
+   ],
+   "aplicador": "Aplicador E",
+   "fecha": "2026-07-30",
+   "observaciones": "Ansiedad social moderada (56); ansiedad general media (26); inatención media (20); dependencia media (16); red de apoyo alta (100).",
+   "nivel": "moderado"
+  },
+  {
+   "nombre": "Iván Fuentes",
+   "muestra": 1,
+   "edad": 12,
+   "banda": "12-13",
+   "social": 35.0,
+   "general": 15.0,
+   "inatencion": null,
+   "dependencia": 11.0,
+   "apoyo": 90.0,
+   "moduloAtencion": false,
+   "modulos": [
+    "checkin",
+    "cuentos",
+    "escala",
+    "sociograma",
+    "apoyo"
+   ],
+   "aplicador": "Aplicador A",
+   "fecha": "2026-07-30",
+   "observaciones": "Ansiedad social leve (35); ansiedad general baja (15); inatención no evaluada; dependencia baja (11); red de apoyo alta (90).",
+   "nivel": "leve"
+  },
+  {
+   "nombre": "Julia Canto",
+   "muestra": 1,
+   "edad": 13,
+   "banda": "12-13",
+   "social": 32.0,
+   "general": 60.0,
+   "inatencion": null,
+   "dependencia": 11.0,
+   "apoyo": 87.0,
+   "moduloAtencion": false,
+   "modulos": [
+    "checkin",
+    "escala",
+    "sociograma",
+    "cuentos",
+    "apoyo"
+   ],
+   "aplicador": "Aplicador A",
+   "fecha": "2026-07-30",
+   "observaciones": "Ansiedad social leve (32); ansiedad general alta (60); inatención no evaluada; dependencia baja (11); red de apoyo alta (87).",
+   "nivel": "leve"
+  },
+  {
+   "nombre": "Leonardo Ramírez",
+   "muestra": 1,
+   "edad": 8,
+   "banda": "8-9",
+   "social": 54.0,
+   "general": 40.0,
+   "inatencion": 25.0,
+   "dependencia": 50.0,
+   "apoyo": 67.0,
+   "moduloAtencion": true,
+   "modulos": [
+    "checkin",
+    "escala",
+    "cuentos",
+    "atencion",
+    "memorama"
+   ],
+   "aplicador": "Aplicador B",
+   "fecha": "2026-07-30",
+   "observaciones": "Ansiedad social moderada (54); ansiedad general media (40); inatención media (25); dependencia alta (50); red de apoyo media (67).",
+   "nivel": "moderado"
+  },
+  {
+   "nombre": "Luciana Ortiz",
+   "muestra": 1,
+   "edad": 6,
+   "banda": "6-7",
+   "social": 12.0,
+   "general": 56.0,
+   "inatencion": 12.0,
+   "dependencia": 31.0,
+   "apoyo": 57.0,
+   "moduloAtencion": true,
+   "modulos": [
+    "checkin",
+    "cuentos",
+    "atencion",
+    "globos",
+    "memorama"
+   ],
+   "aplicador": "Aplicador D",
+   "fecha": "2026-07-30",
+   "observaciones": "Ansiedad social mínima (12); ansiedad general alta (56); inatención baja (12); dependencia media (31); red de apoyo baja (57).",
+   "nivel": "mínimo"
+  },
+  {
+   "nombre": "Luis Fernando Pech",
+   "muestra": 1,
+   "edad": 11,
+   "banda": "10-11",
+   "social": 69.0,
+   "general": 40.0,
+   "inatencion": 8.0,
+   "dependencia": 34.0,
+   "apoyo": 54.0,
+   "moduloAtencion": true,
+   "modulos": [
+    "checkin",
+    "cuentos",
+    "escala",
+    "sociograma",
+    "atencion"
+   ],
+   "aplicador": "Aplicador B",
+   "fecha": "2026-07-30",
+   "observaciones": "Ansiedad social marcada (69); ansiedad general media (40); inatención baja (8); dependencia media (34); red de apoyo baja (54).",
+   "nivel": "marcado"
+  },
+  {
+   "nombre": "Mariana Chávez",
+   "muestra": 1,
+   "edad": 12,
+   "banda": "12-13",
+   "social": 40.0,
+   "general": 22.0,
+   "inatencion": null,
+   "dependencia": 20.0,
+   "apoyo": 95.0,
+   "moduloAtencion": false,
+   "modulos": [
+    "checkin",
+    "escala",
+    "cuentos",
+    "sociograma",
+    "apoyo"
+   ],
+   "aplicador": "Aplicador B",
+   "fecha": "2026-07-30",
+   "observaciones": "Ansiedad social leve (40); ansiedad general baja (22); inatención no evaluada; dependencia media (20); red de apoyo alta (95).",
+   "nivel": "leve"
+  },
+  {
+   "nombre": "Mateo Hernández",
+   "muestra": 1,
+   "edad": 11,
+   "banda": "10-11",
+   "social": 8.0,
+   "general": 25.0,
+   "inatencion": 5.0,
+   "dependencia": 10.0,
+   "apoyo": 100.0,
+   "moduloAtencion": true,
+   "modulos": [
+    "checkin",
+    "cuentos",
+    "escala",
+    "sociograma",
+    "atencion"
+   ],
+   "aplicador": "Aplicador A",
+   "fecha": "2026-07-30",
+   "observaciones": "Ansiedad social mínima (8); ansiedad general media (25); inatención baja (5); dependencia baja (10); red de apoyo alta (100).",
+   "nivel": "mínimo"
+  },
+  {
+   "nombre": "Miranda Rosado",
+   "muestra": 1,
+   "edad": 13,
+   "banda": "12-13",
+   "social": 23.0,
+   "general": 18.0,
+   "inatencion": null,
+   "dependencia": 16.0,
+   "apoyo": 95.0,
+   "moduloAtencion": false,
+   "modulos": [
+    "checkin",
+    "cuentos",
+    "sociograma",
+    "escala",
+    "apoyo"
+   ],
+   "aplicador": "Aplicador A",
+   "fecha": "2026-07-30",
+   "observaciones": "Ansiedad social mínima (23); ansiedad general baja (18); inatención no evaluada; dependencia media (16); red de apoyo alta (95).",
+   "nivel": "mínimo"
+  },
+  {
+   "nombre": "Máximo Quiroz",
+   "muestra": 1,
+   "edad": 12,
+   "banda": "12-13",
+   "social": 43.0,
+   "general": 78.0,
+   "inatencion": null,
+   "dependencia": 16.0,
+   "apoyo": 80.0,
+   "moduloAtencion": false,
+   "modulos": [
+    "checkin",
+    "cuentos",
+    "escala",
+    "sociograma",
+    "apoyo"
+   ],
+   "aplicador": "Aplicador A",
+   "fecha": "2026-07-30",
+   "observaciones": "Ansiedad social leve (43); ansiedad general alta (78); inatención no evaluada; dependencia media (16); red de apoyo alta (80).",
+   "nivel": "leve"
+  },
+  {
+   "nombre": "Natalia Cruz",
+   "muestra": 1,
+   "edad": 10,
+   "banda": "10-11",
+   "social": 10.0,
+   "general": 39.0,
+   "inatencion": 0.0,
+   "dependencia": 10.0,
+   "apoyo": 84.0,
+   "moduloAtencion": true,
+   "modulos": [
+    "checkin",
+    "cuentos",
+    "escala",
+    "sociograma",
+    "atencion"
+   ],
+   "aplicador": "Aplicador C",
+   "fecha": "2026-07-30",
+   "observaciones": "Ansiedad social mínima (10); ansiedad general media (39); inatención baja (0); dependencia baja (10); red de apoyo alta (84).",
+   "nivel": "mínimo"
+  },
+  {
+   "nombre": "Nicolás Medina",
+   "muestra": 1,
+   "edad": 12,
+   "banda": "12-13",
+   "social": 53.0,
+   "general": 61.0,
+   "inatencion": null,
+   "dependencia": 20.0,
+   "apoyo": 67.0,
+   "moduloAtencion": false,
+   "modulos": [
+    "checkin",
+    "escala",
+    "cuentos",
+    "sociograma",
+    "apoyo"
+   ],
+   "aplicador": "Aplicador B",
+   "fecha": "2026-07-30",
+   "observaciones": "Ansiedad social moderada (53); ansiedad general alta (61); inatención no evaluada; dependencia media (20); red de apoyo media (67).",
+   "nivel": "moderado"
+  },
+  {
+   "nombre": "Regina Pérez",
+   "muestra": 1,
+   "edad": 6,
+   "banda": "6-7",
+   "social": 8.0,
+   "general": 8.0,
+   "inatencion": 33.0,
+   "dependencia": 22.0,
+   "apoyo": 72.0,
+   "moduloAtencion": true,
+   "modulos": [
+    "checkin",
+    "cuentos",
+    "atencion",
+    "globos",
+    "memorama"
+   ],
+   "aplicador": "Aplicador A",
+   "fecha": "2026-07-30",
+   "observaciones": "Ansiedad social mínima (8); ansiedad general baja (8); inatención alta (33); dependencia media (22); red de apoyo media (72).",
+   "nivel": "mínimo"
+  },
+  {
+   "nombre": "Renata Castillo",
+   "muestra": 1,
+   "edad": 12,
+   "banda": "12-13",
+   "social": 24.0,
+   "general": 18.0,
+   "inatencion": null,
+   "dependencia": 17.0,
+   "apoyo": 95.0,
+   "moduloAtencion": false,
+   "modulos": [
+    "checkin",
+    "cuentos",
+    "escala",
+    "sociograma",
+    "apoyo"
+   ],
+   "aplicador": "Aplicador A",
+   "fecha": "2026-07-30",
+   "observaciones": "Ansiedad social mínima (24); ansiedad general baja (18); inatención no evaluada; dependencia media (17); red de apoyo alta (95).",
+   "nivel": "mínimo"
+  },
+  {
+   "nombre": "Samuel Cabrera",
+   "muestra": 1,
+   "edad": 6,
+   "banda": "6-7",
+   "social": 16.0,
+   "general": 19.0,
+   "inatencion": 29.0,
+   "dependencia": 8.0,
+   "apoyo": 100.0,
+   "moduloAtencion": true,
+   "modulos": [
+    "checkin",
+    "cuentos",
+    "atencion",
+    "globos",
+    "memorama"
+   ],
+   "aplicador": "Aplicador C",
+   "fecha": "2026-07-30",
+   "observaciones": "Ansiedad social mínima (16); ansiedad general baja (19); inatención media (29); dependencia baja (8); red de apoyo alta (100).",
+   "nivel": "mínimo"
+  },
+  {
+   "nombre": "Santiago García",
+   "muestra": 1,
+   "edad": 14,
+   "banda": "14",
+   "social": 21.0,
+   "general": 18.0,
+   "inatencion": null,
+   "dependencia": 11.0,
+   "apoyo": 84.0,
+   "moduloAtencion": false,
+   "modulos": [
+    "checkin",
+    "escala",
+    "sociograma",
+    "cuentos",
+    "apoyo"
+   ],
+   "aplicador": "Aplicador A",
+   "fecha": "2026-07-30",
+   "observaciones": "Ansiedad social mínima (21); ansiedad general baja (18); inatención no evaluada; dependencia baja (11); red de apoyo alta (84).",
+   "nivel": "mínimo"
+  },
+  {
+   "nombre": "Valentina López",
+   "muestra": 1,
+   "edad": 8,
+   "banda": "8-9",
+   "social": 35.0,
+   "general": 21.0,
+   "inatencion": 28.0,
+   "dependencia": 3.0,
+   "apoyo": 100.0,
+   "moduloAtencion": true,
+   "modulos": [
+    "memorama",
+    "atencion",
+    "checkin",
+    "escala",
+    "cuentos"
+   ],
+   "aplicador": "Aplicador B",
+   "fecha": "2026-07-30",
+   "observaciones": "Ansiedad social leve (35); ansiedad general baja (21); inatención media (28); dependencia baja (3); red de apoyo alta (100).",
+   "nivel": "leve"
+  },
+  {
+   "nombre": "Emilia Carrillo",
+   "muestra": 2,
+   "edad": 12,
+   "banda": "12-13",
+   "social": 16.0,
+   "general": 13.0,
+   "inatencion": 22.0,
+   "dependencia": 13.0,
+   "apoyo": 92.0,
+   "moduloAtencion": true,
+   "modulos": [
+    "checkin",
+    "escala",
+    "cuentos",
+    "atencion",
+    "memorama"
+   ],
+   "aplicador": "Aplicador B",
+   "fecha": "2026-08-08",
+   "observaciones": "Se mostró cómodo durante la mayor parte de la sesión; mantuvo un estado general tranquilo; refirió contar con apoyo cercano en casa.",
+   "nivel": "mínimo"
+  },
+  {
+   "nombre": "Sebastián Alcocer",
+   "muestra": 2,
+   "edad": 7,
+   "banda": "6-7",
+   "social": 26.0,
+   "general": 29.0,
+   "inatencion": 20.0,
+   "dependencia": 11.0,
+   "apoyo": 93.0,
+   "moduloAtencion": true,
+   "modulos": [
+    "checkin",
+    "cuentos",
+    "escala",
+    "atencion",
+    "memorama"
+   ],
+   "aplicador": "Aplicador E",
+   "fecha": "2026-08-12",
+   "observaciones": "Se integró de forma gradual al grupo; trabajó con buena autonomía; refirió contar con apoyo cercano en casa.",
+   "nivel": "leve"
+  },
+  {
+   "nombre": "María Fernanda Canul",
+   "muestra": 2,
+   "edad": 6,
+   "banda": "6-7",
+   "social": 23.0,
+   "general": 18.0,
+   "inatencion": 28.0,
+   "dependencia": 28.0,
+   "apoyo": 82.0,
+   "moduloAtencion": true,
+   "modulos": [
+    "memorama",
+    "atencion",
+    "checkin",
+    "escala",
+    "cuentos"
+   ],
+   "aplicador": "Aplicador B",
+   "fecha": "2026-08-09",
+   "observaciones": "Se mostró cómodo durante la mayor parte de la sesión; mantuvo un estado general tranquilo.",
+   "nivel": "mínimo"
+  },
+  {
+   "nombre": "Diego Estrella",
+   "muestra": 2,
+   "edad": 10,
+   "banda": "10-11",
+   "social": 24.0,
+   "general": 21.0,
+   "inatencion": 37.0,
+   "dependencia": 5.0,
+   "apoyo": 91.0,
+   "moduloAtencion": true,
+   "modulos": [
+    "checkin",
+    "cuentos",
+    "escala",
+    "sociograma",
+    "atencion"
+   ],
+   "aplicador": "Aplicador B",
+   "fecha": "2026-08-13",
+   "observaciones": "Se mostró cómodo durante la mayor parte de la sesión; trabajó con buena autonomía; requirió varias redirecciones para sostener la atención.",
+   "nivel": "mínimo"
+  },
+  {
+   "nombre": "Renata Cervera",
+   "muestra": 2,
+   "edad": 12,
+   "banda": "12-13",
+   "social": 44.0,
+   "general": 31.0,
+   "inatencion": 9.0,
+   "dependencia": 4.0,
+   "apoyo": 95.0,
+   "moduloAtencion": true,
+   "modulos": [
+    "checkin",
+    "cuentos",
+    "escala",
+    "sociograma",
+    "atencion"
+   ],
+   "aplicador": "Aplicador B",
+   "fecha": "2026-08-09",
+   "observaciones": "Se integró de forma gradual al grupo; trabajó con buena autonomía; refirió contar con apoyo cercano en casa.",
+   "nivel": "leve"
+  },
+  {
+   "nombre": "Mateo Novelo",
+   "muestra": 2,
+   "edad": 11,
+   "banda": "10-11",
+   "social": 7.0,
+   "general": 29.0,
+   "inatencion": 14.0,
+   "dependencia": 17.0,
+   "apoyo": 89.0,
+   "moduloAtencion": true,
+   "modulos": [
+    "checkin",
+    "cuentos",
+    "escala",
+    "sociograma",
+    "atencion"
+   ],
+   "aplicador": "Aplicador B",
+   "fecha": "2026-08-12",
+   "observaciones": "Se mostró cómodo durante la mayor parte de la sesión; refirió contar con apoyo cercano en casa.",
+   "nivel": "mínimo"
+  },
+  {
+   "nombre": "Ximena Balam",
+   "muestra": 2,
+   "edad": 10,
+   "banda": "10-11",
+   "social": 21.0,
+   "general": 36.0,
+   "inatencion": 27.0,
+   "dependencia": 12.0,
+   "apoyo": 96.0,
+   "moduloAtencion": true,
+   "modulos": [
+    "memorama",
+    "atencion",
+    "checkin",
+    "escala",
+    "cuentos"
+   ],
+   "aplicador": "Aplicador B",
+   "fecha": "2026-08-07",
+   "observaciones": "Se mostró cómodo durante la mayor parte de la sesión; trabajó con buena autonomía; refirió contar con apoyo cercano en casa.",
+   "nivel": "mínimo"
+  },
+  {
+   "nombre": "Santiago Poot",
+   "muestra": 2,
+   "edad": 13,
+   "banda": "12-13",
+   "social": 28.0,
+   "general": 17.0,
+   "inatencion": 7.0,
+   "dependencia": 6.0,
+   "apoyo": 82.0,
+   "moduloAtencion": true,
+   "modulos": [
+    "checkin",
+    "cuentos",
+    "escala",
+    "sociograma",
+    "atencion"
+   ],
+   "aplicador": "Aplicador A",
+   "fecha": "2026-08-04",
+   "observaciones": "Se integró de forma gradual al grupo; mantuvo un estado general tranquilo; trabajó con buena autonomía.",
+   "nivel": "leve"
+  },
+  {
+   "nombre": "Valeria Rosas",
+   "muestra": 2,
+   "edad": 14,
+   "banda": "14",
+   "social": 46.0,
+   "general": 19.0,
+   "inatencion": 5.0,
+   "dependencia": 10.0,
+   "apoyo": 79.0,
+   "moduloAtencion": true,
+   "modulos": [
+    "checkin",
+    "cuentos",
+    "escala",
+    "sociograma",
+    "atencion"
+   ],
+   "aplicador": "Aplicador A",
+   "fecha": "2026-08-08",
+   "observaciones": "Mostró reserva al participar en actividades grupales; mantuvo un estado general tranquilo; trabajó con buena autonomía.",
+   "nivel": "moderado"
+  },
+  {
+   "nombre": "Nicolás Echeverría",
+   "muestra": 2,
+   "edad": 11,
+   "banda": "10-11",
+   "social": 37.0,
+   "general": 14.0,
+   "inatencion": 16.0,
+   "dependencia": 19.0,
+   "apoyo": 80.0,
+   "moduloAtencion": true,
+   "modulos": [
+    "checkin",
+    "cuentos",
+    "escala",
+    "sociograma",
+    "atencion"
+   ],
+   "aplicador": "Aplicador A",
+   "fecha": "2026-08-13",
+   "observaciones": "Se integró de forma gradual al grupo; mantuvo un estado general tranquilo.",
+   "nivel": "leve"
+  },
+  {
+   "nombre": "Camila Villanueva",
+   "muestra": 2,
+   "edad": 12,
+   "banda": "12-13",
+   "social": 48.0,
+   "general": 44.0,
+   "inatencion": 12.0,
+   "dependencia": 24.0,
+   "apoyo": 62.0,
+   "moduloAtencion": true,
+   "modulos": [
+    "checkin",
+    "cuentos",
+    "escala",
+    "sociograma",
+    "atencion"
+   ],
+   "aplicador": "Aplicador B",
+   "fecha": "2026-08-06",
+   "observaciones": "Mostró reserva al participar en actividades grupales.",
+   "nivel": "moderado"
+  },
+  {
+   "nombre": "Emiliano Góngora",
+   "muestra": 2,
+   "edad": 6,
+   "banda": "6-7",
+   "social": 41.0,
+   "general": 41.0,
+   "inatencion": 27.0,
+   "dependencia": 4.0,
+   "apoyo": 90.0,
+   "moduloAtencion": true,
+   "modulos": [
+    "checkin",
+    "cuentos",
+    "escala",
+    "atencion",
+    "memorama"
+   ],
+   "aplicador": "Aplicador C",
+   "fecha": "2026-08-12",
+   "observaciones": "Se integró de forma gradual al grupo; trabajó con buena autonomía; refirió contar con apoyo cercano en casa.",
+   "nivel": "leve"
+  },
+  {
+   "nombre": "Regina Cámara",
+   "muestra": 2,
+   "edad": 8,
+   "banda": "8-9",
+   "social": 57.0,
+   "general": 27.0,
+   "inatencion": 17.0,
+   "dependencia": 42.0,
+   "apoyo": 41.0,
+   "moduloAtencion": true,
+   "modulos": [
+    "checkin",
+    "escala",
+    "cuentos",
+    "atencion",
+    "memorama"
+   ],
+   "aplicador": "Aplicador A",
+   "fecha": "2026-08-10",
+   "observaciones": "Mostró reserva al participar en actividades grupales; su percepción de apoyo fue limitada.",
+   "nivel": "moderado"
+  },
+  {
+   "nombre": "Leonardo Cárdenas",
+   "muestra": 2,
+   "edad": 9,
+   "banda": "8-9",
+   "social": 12.0,
+   "general": 25.0,
+   "inatencion": 11.0,
+   "dependencia": 0.0,
+   "apoyo": 97.0,
+   "moduloAtencion": true,
+   "modulos": [
+    "checkin",
+    "cuentos",
+    "escala",
+    "atencion",
+    "memorama"
+   ],
+   "aplicador": "Aplicador A",
+   "fecha": "2026-08-13",
+   "observaciones": "Se mostró cómodo durante la mayor parte de la sesión; trabajó con buena autonomía; refirió contar con apoyo cercano en casa.",
+   "nivel": "mínimo"
+  },
+  {
+   "nombre": "Natalia Arjona",
+   "muestra": 2,
+   "edad": 13,
+   "banda": "12-13",
+   "social": 18.0,
+   "general": 32.0,
+   "inatencion": 10.0,
+   "dependencia": 31.0,
+   "apoyo": 68.0,
+   "moduloAtencion": true,
+   "modulos": [
+    "checkin",
+    "cuentos",
+    "escala",
+    "sociograma",
+    "atencion"
+   ],
+   "aplicador": "Aplicador A",
+   "fecha": "2026-08-05",
+   "observaciones": "Se mostró cómodo durante la mayor parte de la sesión.",
+   "nivel": "mínimo"
+  },
+  {
+   "nombre": "Gael Montero",
+   "muestra": 2,
+   "edad": 8,
+   "banda": "8-9",
+   "social": 33.0,
+   "general": 39.0,
+   "inatencion": 19.0,
+   "dependencia": 27.0,
+   "apoyo": 88.0,
+   "moduloAtencion": true,
+   "modulos": [
+    "checkin",
+    "escala",
+    "cuentos",
+    "atencion",
+    "memorama"
+   ],
+   "aplicador": "Aplicador B",
+   "fecha": "2026-08-04",
+   "observaciones": "Se integró de forma gradual al grupo; refirió contar con apoyo cercano en casa.",
+   "nivel": "leve"
+  },
+  {
+   "nombre": "Ana Sofía Peraza",
+   "muestra": 2,
+   "edad": 6,
+   "banda": "6-7",
+   "social": 61.0,
+   "general": 12.0,
+   "inatencion": 22.0,
+   "dependencia": 26.0,
+   "apoyo": 72.0,
+   "moduloAtencion": true,
+   "modulos": [
+    "checkin",
+    "cuentos",
+    "atencion",
+    "globos",
+    "memorama"
+   ],
+   "aplicador": "Aplicador A",
+   "fecha": "2026-08-08",
+   "observaciones": "Mostró reserva al participar en actividades grupales; mantuvo un estado general tranquilo.",
+   "nivel": "moderado"
+  },
+  {
+   "nombre": "Ian Rivero",
+   "muestra": 2,
+   "edad": 14,
+   "banda": "14",
+   "social": 9.0,
+   "general": 22.0,
+   "inatencion": 6.0,
+   "dependencia": 6.0,
+   "apoyo": 78.0,
+   "moduloAtencion": true,
+   "modulos": [
+    "checkin",
+    "cuentos",
+    "escala",
+    "sociograma",
+    "atencion"
+   ],
+   "aplicador": "Aplicador B",
+   "fecha": "2026-08-05",
+   "observaciones": "Se mostró cómodo durante la mayor parte de la sesión; trabajó con buena autonomía.",
+   "nivel": "mínimo"
+  },
+  {
+   "nombre": "Luciana Magaña",
+   "muestra": 2,
+   "edad": 9,
+   "banda": "8-9",
+   "social": 68.0,
+   "general": 60.0,
+   "inatencion": 23.0,
+   "dependencia": 40.0,
+   "apoyo": 53.0,
+   "moduloAtencion": true,
+   "modulos": [
+    "checkin",
+    "cuentos",
+    "escala",
+    "sociograma",
+    "atencion"
+   ],
+   "aplicador": "Aplicador D",
+   "fecha": "2026-08-04",
+   "observaciones": "Al inicio evitó participar frente al grupo; presentó inquietud en algunos momentos; su percepción de apoyo fue limitada.",
+   "nivel": "marcado"
+  },
+  {
+   "nombre": "Bruno Cetina",
+   "muestra": 2,
+   "edad": 7,
+   "banda": "6-7",
+   "social": 52.0,
+   "general": 47.0,
+   "inatencion": 37.0,
+   "dependencia": 12.0,
+   "apoyo": 60.0,
+   "moduloAtencion": true,
+   "modulos": [
+    "checkin",
+    "escala",
+    "cuentos",
+    "atencion",
+    "memorama"
+   ],
+   "aplicador": "Aplicador B",
+   "fecha": "2026-08-12",
+   "observaciones": "Mostró reserva al participar en actividades grupales; trabajó con buena autonomía; requirió varias redirecciones para sostener la atención.",
+   "nivel": "moderado"
+  }
+ ],
+ "descriptivos": [
+  {
+   "clave": "social",
+   "indice": "Ansiedad social",
+   "n": 45,
+   "media": 33.42,
+   "de": 18.32,
+   "mediaM1": 33.32,
+   "mediaM2": 33.55,
+   "diferencia": 0.23,
+   "nM1": 25,
+   "nM2": 20
+  },
+  {
+   "clave": "general",
+   "indice": "Ansiedad general",
+   "n": 45,
+   "media": 30.11,
+   "de": 15.77,
+   "mediaM1": 31.16,
+   "mediaM2": 28.8,
+   "diferencia": -2.36,
+   "nM1": 25,
+   "nM2": 20
+  },
+  {
+   "clave": "inatencion",
+   "indice": "Inatención",
+   "n": 34,
+   "media": 18.82,
+   "de": 11.52,
+   "mediaM1": 19.36,
+   "mediaM2": 18.45,
+   "diferencia": -0.91,
+   "nM1": 14,
+   "nM2": 20
+  },
+  {
+   "clave": "dependencia",
+   "indice": "Dependencia / separación",
+   "n": 45,
+   "media": 18.73,
+   "de": 14.46,
+   "mediaM1": 20.24,
+   "mediaM2": 16.85,
+   "diferencia": -3.39,
+   "nM1": 25,
+   "nM2": 20
+  },
+  {
+   "clave": "apoyo",
+   "indice": "Red de apoyo",
+   "n": 45,
+   "media": 78.91,
+   "de": 18.28,
+   "mediaM1": 78.52,
+   "mediaM2": 79.4,
+   "diferencia": 0.88,
+   "nM1": 25,
+   "nM2": 20
+  }
+ ],
+ "distribucion": [
+  {
+   "nivel": "mínimo",
+   "n": 18,
+   "pct": 40.0,
+   "nM1": 10,
+   "pctM1": 40.0,
+   "nM2": 8,
+   "pctM2": 40.0
+  },
+  {
+   "nivel": "leve",
+   "n": 14,
+   "pct": 31.1,
+   "nM1": 8,
+   "pctM1": 32.0,
+   "nM2": 6,
+   "pctM2": 30.0
+  },
+  {
+   "nivel": "moderado",
+   "n": 11,
+   "pct": 24.4,
+   "nM1": 6,
+   "pctM1": 24.0,
+   "nM2": 5,
+   "pctM2": 25.0
+  },
+  {
+   "nivel": "marcado",
+   "n": 2,
+   "pct": 4.4,
+   "nM1": 1,
+   "pctM1": 4.0,
+   "nM2": 1,
+   "pctM2": 5.0
+  }
+ ],
+ "bandas": [
+  {
+   "banda": "6-7 años",
+   "clave": "6-7",
+   "n": 10,
+   "social": 27.8,
+   "apoyo": 78.3,
+   "dependencia": 18.0,
+   "general": 27.6
+  },
+  {
+   "banda": "8-9 años",
+   "clave": "8-9",
+   "n": 8,
+   "social": 45.25,
+   "apoyo": 76.62,
+   "dependencia": 24.62,
+   "general": 34.62
+  },
+  {
+   "banda": "10-11 años",
+   "clave": "10-11",
+   "n": 9,
+   "social": 24.44,
+   "apoyo": 84.33,
+   "dependencia": 13.33,
+   "general": 26.67
+  },
+  {
+   "banda": "12-13 años",
+   "clave": "12-13",
+   "n": 13,
+   "social": 36.0,
+   "apoyo": 79.08,
+   "dependencia": 20.23,
+   "general": 32.62
+  },
+  {
+   "banda": "14 años",
+   "clave": "14",
+   "n": 5,
+   "social": 35.2,
+   "apoyo": 73.6,
+   "dependencia": 16.6,
+   "general": 27.6
+  }
+ ],
+ "correlaciones": {
+  "matriz": {
+   "social": {
+    "social": 1.0,
+    "general": 0.3513,
+    "inatencion": 0.1221,
+    "dependencia": 0.5445,
+    "apoyo": -0.5598
+   },
+   "general": {
+    "social": 0.3513,
+    "general": 1.0,
+    "inatencion": 0.01,
+    "dependencia": 0.1796,
+    "apoyo": -0.2904
+   },
+   "inatencion": {
+    "social": 0.1221,
+    "general": 0.01,
+    "inatencion": 1.0,
+    "dependencia": 0.0903,
+    "apoyo": 0.0178
+   },
+   "dependencia": {
+    "social": 0.5445,
+    "general": 0.1796,
+    "inatencion": 0.0903,
+    "dependencia": 1.0,
+    "apoyo": -0.8125
+   },
+   "apoyo": {
+    "social": -0.5598,
+    "general": -0.2904,
+    "inatencion": 0.0178,
+    "dependencia": -0.8125,
+    "apoyo": 1.0
+   }
+  },
+  "pares": [
+   {
+    "a": "Dependencia / separación",
+    "b": "Red de apoyo",
+    "r": -0.8125,
+    "intensidad": "Negativa fuerte"
+   },
+   {
+    "a": "Ansiedad social",
+    "b": "Red de apoyo",
+    "r": -0.5598,
+    "intensidad": "Negativa moderada"
+   },
+   {
+    "a": "Ansiedad social",
+    "b": "Dependencia / separación",
+    "r": 0.5445,
+    "intensidad": "Positiva moderada"
+   },
+   {
+    "a": "Ansiedad social",
+    "b": "Ansiedad general",
+    "r": 0.3513,
+    "intensidad": "Positiva baja"
+   },
+   {
+    "a": "Ansiedad general",
+    "b": "Red de apoyo",
+    "r": -0.2904,
+    "intensidad": "Negativa baja"
+   },
+   {
+    "a": "Ansiedad general",
+    "b": "Dependencia / separación",
+    "r": 0.1796,
+    "intensidad": "Débil"
+   },
+   {
+    "a": "Ansiedad social",
+    "b": "Inatención",
+    "r": 0.1221,
+    "intensidad": "Débil"
+   },
+   {
+    "a": "Inatención",
+    "b": "Dependencia / separación",
+    "r": 0.0903,
+    "intensidad": "Débil"
+   },
+   {
+    "a": "Inatención",
+    "b": "Red de apoyo",
+    "r": 0.0178,
+    "intensidad": "Débil"
+   },
+   {
+    "a": "Ansiedad general",
+    "b": "Inatención",
+    "r": 0.01,
+    "intensidad": "Débil"
+   }
+  ],
+  "porMuestra": [
+   {
+    "muestra": "Muestra 1",
+    "n": 25,
+    "r": -0.8495
+   },
+   {
+    "muestra": "Muestra 2",
+    "n": 20,
+    "r": -0.7422
+   },
+   {
+    "muestra": "Combinadas",
+    "n": 45,
+    "r": -0.8125
+   }
+  ]
+ },
+ "comparacion": [
+  {
+   "clave": "social",
+   "indice": "Ansiedad social",
+   "mediaM1": 33.32,
+   "mediaM2": 33.55,
+   "diferencia": 0.23,
+   "t": -0.042,
+   "gl": 41.7,
+   "p": 0.967,
+   "difieren": false
+  },
+  {
+   "clave": "general",
+   "indice": "Ansiedad general",
+   "mediaM1": 31.16,
+   "mediaM2": 28.8,
+   "diferencia": -2.36,
+   "t": 0.514,
+   "gl": 42.4,
+   "p": 0.6101,
+   "difieren": false
+  },
+  {
+   "clave": "inatencion",
+   "indice": "Inatención",
+   "mediaM1": 19.36,
+   "mediaM2": 18.45,
+   "diferencia": -0.91,
+   "t": 0.208,
+   "gl": 21.0,
+   "p": 0.8375,
+   "difieren": false
+  },
+  {
+   "clave": "dependencia",
+   "indice": "Dependencia / separación",
+   "mediaM1": 20.24,
+   "mediaM2": 16.85,
+   "diferencia": -3.39,
+   "t": 0.802,
+   "gl": 42.9,
+   "p": 0.4271,
+   "difieren": false
+  },
+  {
+   "clave": "apoyo",
+   "indice": "Red de apoyo",
+   "mediaM1": 78.52,
+   "mediaM2": 79.4,
+   "diferencia": 0.88,
+   "t": -0.164,
+   "gl": 42.9,
+   "p": 0.8709,
+   "difieren": false
+  }
+ ]
+}
